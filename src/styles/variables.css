@@ -1,0 +1,47 @@
+:root {
+  font-family: "Inter", "Segoe UI", Arial, sans-serif;
+  color: var(--theme-text);
+  background: var(--theme-bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+
+  --charcoal: #171717;
+  --orange: #f07824;
+  --white: #fff;
+  --steel: #a7adb4;
+  --theme-bg: #fff;
+  --theme-text: #202020;
+  --theme-muted: #68717b;
+  --theme-line: #e4e6e8;
+  --theme-surface: #f5f5f5;
+  --theme-raised: #fff;
+  --theme-accent-soft: #fff3ea;
+  --navy: var(--theme-text);
+  --line: var(--theme-line);
+  --surface: var(--theme-surface);
+  --container: 1180px;
+  --gutter: clamp(22px, 5vw, 72px);
+  --ease: 220ms ease;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --theme-bg: #111;
+  --theme-text: #f2f2f2;
+  --theme-muted: #b4b4b4;
+  --theme-line: #383838;
+  --theme-surface: #1b1b1b;
+  --theme-raised: #242424;
+  --theme-accent-soft: #302219;
+  --background: #111;
+  --foreground: #f2f2f2;
+  --card: #1b1b1b;
+  --card-foreground: #f2f2f2;
+  --popover: #1b1b1b;
+  --popover-foreground: #f2f2f2;
+  --muted: #282828;
+  --muted-foreground: #b4b4b4;
+  --border: #383838;
+  --input: #383838;
+  --ring: #b4b4b4;
+}
