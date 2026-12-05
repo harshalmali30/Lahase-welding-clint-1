@@ -1,6 +1,7 @@
 import { ArrowDown, ArrowRight, BadgeCheck, MoveUpRight } from "lucide-react";
 import { Link } from "react-router-dom";
 import { useLanguage } from "../LanguageContext.jsx";
+import { publicAsset } from "../lib/public-asset.js";
 import Button from "../components/Button.jsx";
 import FadeContent from "../components/ui/fade-content.jsx";
 import ProjectCard from "../components/ProjectCard.jsx";
@@ -15,7 +16,7 @@ export default function Home() {
   return (
     <>
       <section className="hero">
-        <img className="hero__image" src="/images/forge-floor.svg" alt="" />
+        <img className="hero__image" src={publicAsset("images/forge-floor.svg")} alt="" />
         <div className="hero__shade" />
         <FadeContent
             className="container hero__content"

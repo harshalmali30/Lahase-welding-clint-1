@@ -1,5 +1,6 @@
 import { ArrowRight, Check } from "lucide-react";
 import { useLanguage } from "../LanguageContext.jsx";
+import { publicAsset } from "../lib/public-asset.js";
 import Button from "../components/Button.jsx";
 import SectionHeading from "../components/SectionHeading.jsx";
 import FadeContent from "../components/ui/fade-content.jsx";
@@ -18,7 +19,7 @@ export default function About() {
       </section>
       <section className="section-pad">
         <FadeContent className="container about-grid" effect="mist" duration={1.1} stagger={0.12}>
-          <div className="about-image"><img src="/images/forge-floor.svg" alt={t("Illustrated metal fabrication workshop")} /></div>
+          <div className="about-image"><img src={publicAsset("images/forge-floor.svg")} alt={t("Illustrated metal fabrication workshop")} /></div>
           <div className="about-copy">
             <SectionHeading eyebrow={t("Our point of view")} title={t("Make it right. Make it last.")} />
             <p className="body-copy">{t("Lahase Welding & Fabrication is built on a straightforward belief: the details matter. A clean finish, a careful fit, a clear conversation — each is part of doing the job properly.")}</p>

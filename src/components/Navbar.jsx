@@ -2,6 +2,7 @@ import { MessageCircle, Moon, Phone, Sun } from "lucide-react";
 import { useLocation } from "react-router-dom";
 import { useLanguage } from "../LanguageContext.jsx";
 import { useTheme } from "../ThemeContext.jsx";
+import { publicAsset } from "../lib/public-asset.js";
 import WhatsAppMenu from "./WhatsAppMenu.jsx";
 import RubberSegment from "./ui/rubber-segment.jsx";
 import StaggeredMenu from "./ui/staggered-menu.jsx";
@@ -26,8 +27,8 @@ export default function Navbar() {
     <StaggeredMenu
       isFixed
       items={links.map(({ to, label }) => ({ link: to, label: t(label), ariaLabel: t(label) }))}
-      logoEmblemUrl="/images/logo/lahase-welding-logo.png"
-      logoUrl="/images/logo/lahase-wordmark.png"
+      logoEmblemUrl={publicAsset("images/logo/lahase-welding-logo.png")}
+      logoUrl={publicAsset("images/logo/lahase-wordmark.png")}
       logoAlt={t("Lahase Welding & Fabrication")}
       logoFilter={knownRoutes.includes(pathname) ? undefined : "brightness(0)"}
       menuLabel={t("Menu")}

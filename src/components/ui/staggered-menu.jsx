@@ -4,6 +4,7 @@ import React, { useCallback, useLayoutEffect, useRef, useState } from 'react';
 import { gsap } from 'gsap';
 import { Link } from 'react-router-dom';
 import StarBorder from '../StarBorder.jsx';
+import { publicAsset } from '../../lib/public-asset.js';
 
 export const StaggeredMenu = ({
   position = 'right',
@@ -13,8 +14,8 @@ export const StaggeredMenu = ({
   displaySocials = true,
   displayItemNumbering = true,
   className,
-  logoEmblemUrl = '/images/logo/lahase-welding-logo.png',
-  logoUrl = '/images/logo/lahase-wordmark.png',
+  logoEmblemUrl = publicAsset('images/logo/lahase-welding-logo.png'),
+  logoUrl = publicAsset('images/logo/lahase-wordmark.png'),
   logoAlt = 'Home',
   logoFilter,
   menuLabel = 'Menu',
